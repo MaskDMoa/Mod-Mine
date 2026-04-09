@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+bin/
+
+# IDEs
+.idea/
+*.iml
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Forge/NeoForge run folders
+run/
+runs/
+out/
