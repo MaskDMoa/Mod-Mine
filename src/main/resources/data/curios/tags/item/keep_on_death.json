@@ -1,7 +1,17 @@
 {
   "replace": false,
   "values": [
+    "mystical:regeneration_charm",
+    "mystical:strong_regeneration_charm",
+    "mystical:vita_dei",
     "mystical:summa_blasphemia",
-    "mystical:vita_dei"
+    "mystical:coral_ring",
+    "mystical:steampunk_clock",
+    "mystical:nature_crown",
+    "mystical:devon_face",
+    "mystical:cellphone",
+    "mystical:odisseu",
+    "mystical:luminaria_dourada",
+    "mystical:forja_silente"
   ]
 }
