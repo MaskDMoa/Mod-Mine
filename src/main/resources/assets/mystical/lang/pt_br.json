@@ -1,0 +1,86 @@
+{
+  "itemGroup.mystical": "Mystical",
+
+  "item.mystical.regeneration_charm": "Amuleto de Regeneração",
+  "item.mystical.regeneration_charm.desc": "Um murmúrio suave de energia vital.",
+  "item.mystical.regeneration_charm.effect": "✦ Regeneração I enquanto equipado",
+
+  "item.mystical.strong_regeneration_charm": "Amuleto de Regeneração Forte",
+  "item.mystical.strong_regeneration_charm.desc": "Pulsa com magia de cura amplificada.",
+  "item.mystical.strong_regeneration_charm.effect": "✦ Regeneração II enquanto equipado",
+
+  "item.mystical.vita_dei": "Vita Dei",
+  "item.mystical.vita_dei.desc": "Uma marca divina gravada na alma.",
+  "item.mystical.vita_dei.effect": "✦ Regeneração II enquanto equipado",
+  "item.mystical.vita_dei.cursed": "☠ Não pode ser removido",
+  "item.mystical.vita_dei.kept": "☠ Mantido na morte",
+
+  "item.mystical.summa_blasphemia": "Summa Blasphemia",
+  "item.mystical.summa_blasphemia.desc": "Um sigilo amaldiçoado gravado na carne e espírito.",
+  "item.mystical.summa_blasphemia.effect": "✦ Reflete 30% do dano aos atacantes",
+  "item.mystical.summa_blasphemia.cursed": "☠ Não pode ser removido",
+  "item.mystical.summa_blasphemia.kept": "☠ Mantido na morte",
+
+  "item.mystical.coral_ring": "Anel de Corais",
+  "item.mystical.coral_ring.desc": "Forjado nas profundezas do abismo.",
+  "item.mystical.coral_ring.effect1": "✦ Respiração Aquática enquanto equipado",
+  "item.mystical.coral_ring.effect2": "✦ Comer peixe concede buffs aleatórios",
+
+  "item.mystical.steampunk_clock": "Relógio Steampunk",
+  "item.mystical.steampunk_clock.desc": "Engrenagens e mecanismos em perfeita sincronia.",
+  "item.mystical.steampunk_clock.effect": "✦ Remove todos os efeitos ao usar",
+  "item.mystical.steampunk_clock.cooldown": "⏱ Recarga: 150 segundos",
+
+  "item.mystical.nature_crown": "Coroa do Amanhecer",
+  "item.mystical.nature_crown.desc": "Tecida com a primeira luz da aurora.",
+  "item.mystical.nature_crown.effect1": "✦ Imunidade a Veneno",
+  "item.mystical.nature_crown.effect2": "✦ Aura benéfica para aliados próximos",
+  "item.mystical.nature_crown.armor": "🛡 Proteção de armadura de couro",
+
+  "item.mystical.devon_face": "Rosto de Devon",
+  "item.mystical.devon_face.desc": "Uma máscara sombria sussurrando segredos esquecidos.",
+  "item.mystical.devon_face.effect1": "✦ Visão Noturna permanente",
+  "item.mystical.devon_face.effect2": "✦ Revela entidades próximas",
+  "item.mystical.devon_face.effect3": "✦ Força I à noite ou perto de inimigos",
+  "item.mystical.devon_face.penalty": "⚠ +15% de dano recebido",
+
+  "item.mystical.cellphone": "Celular",
+  "item.mystical.cellphone.description": "Invoca uma arma aleatória de outra dimensão.",
+  "item.mystical.cellphone.warning": "⚠ Armas geradas têm apenas um uso!",
+
+  "item.mystical.odisseu": "Odisseu",
+  "item.mystical.odisseu.lore1": "A quem já se esqueceu",
+  "item.mystical.odisseu.lore2": "De sua jornada....",
+  "item.mystical.odisseu.lore3": "A odisséia teve um propósito.",
+  "item.mystical.odisseu.ability": "⚡ Ímpeto de Odisseu (Shift + Clique Direito)",
+  "item.mystical.odisseu.ability_desc": "Concede Força II por 8s. Recarga: 30s.",
+  "item.mystical.odisseu.ability_warn": "⚠ Você recebe 30% mais dano por 10s!",
+
+  "item.mystical.luminaria_dourada": "Luminária Dourada",
+  "item.mystical.luminaria_dourada.desc": "Um colar imbuído de luz ansiosa.",
+  "item.mystical.luminaria_dourada.overthinking": "✦ Overthinking",
+  "item.mystical.luminaria_dourada.overthinking_desc": "Revela todas as entidades em 25 blocos.",
+  "item.mystical.luminaria_dourada.escape": "✦ Saída de Emergência",
+  "item.mystical.luminaria_dourada.escape_desc": "Teleporta para segurança quando HP < 20%. (90s CD)",
+  "item.mystical.luminaria_dourada.surprise": "✦ Ataque Surpresa",
+  "item.mystical.luminaria_dourada.surprise_desc": "+30% de dano em alvos que não te atacaram.",
+
+  "chat.mystical.cellphone_success": "Sinal encontrado! Recebido: %s",
+  "chat.mystical.cellphone_no_signal": "Procurando sinal... sua conexão falhou.",
+  "chat.mystical.cellphone_explode": "Erro crítico! A bateria explodiu!",
+  "chat.mystical.cooldowns_reset": "Todos os tempos de espera místicos foram resetados!",
+  "chat.mystical.odisseu_activate": "O ímpeto de Odisseu corre em suas veias!",
+  "chat.mystical.luminaria_escape": "Saída de emergência ativada!",
+  
+  "item.mystical.forja_silente": "Forja Silente",
+  "item.mystical.forja_silente.lore1": "Um pequeno fragmento daquilo do que nunca vai murchar.",
+  "item.mystical.forja_silente.lore2": "A alma de um homem, há muito fria, reencontra o calor de suas outras versões.",
+  "item.mystical.forja_silente.lore3": ", o ferreiro, em todos os mundos.",
+  "item.mystical.forja_silente.ability": "⚡ Forja Desperta (Shift + Clique Direito)",
+  "item.mystical.forja_silente.ability_desc": "Concede Pressa II e permite quebrar obsidiana por 60s.",
+  "item.mystical.forja_silente.ability_cooldown": "⏱ Recarga: 150s (90s após efeito)",
+  "item.mystical.forja_silente.normal_tier": "⛏ Nível de mineração: Ferro/Pedra",
+  "item.mystical.forja_silente.active_tier": "⛏ Ativo: Quebra Obsidiana!",
+  "chat.mystical.forja_silente_activate": "A forja desperta! Suas mãos ardem com o calor primordial!",
+  "chat.mystical.forja_silente_bound": "A Forja Silente sentiu sua alma. Agora, ela pertence apenas a você."
+}

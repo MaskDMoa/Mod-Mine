@@ -1,8 +1,11 @@
 package org.mystical;
 
 import com.mojang.logging.LogUtils;
+import com.mojang.serialization.Codec;
+import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
@@ -20,11 +23,9 @@ import net.neoforged.neoforge.event.server.ServerStartingEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import net.neoforged.fml.event.lifecycle.InterModEnqueueEvent;
-import net.neoforged.fml.InterModComms;
-import top.theillusivec4.curios.api.SlotTypeMessage;
 import top.theillusivec4.curios.api.CuriosApi;
 import top.theillusivec4.curios.api.client.CuriosRendererRegistry;
+import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
 import org.slf4j.Logger;
 
@@ -36,6 +37,7 @@ public class Mystical {
 
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
+    public static final DeferredRegister<DataComponentType<?>> DATA_COMPONENT_TYPES = DeferredRegister.create(Registries.DATA_COMPONENT_TYPE, MODID);
 
     public static final DeferredItem<Item> REGENERATION_CHARM = ITEMS.register(
             "regeneration_charm",
@@ -57,6 +59,56 @@ public class Mystical {
             () -> new SummaBlasphemiaItem(new Item.Properties().stacksTo(1))
     );
 
+    public static final DeferredItem<Item> CORAL_RING = ITEMS.register(
+            "coral_ring",
+            () -> new CoralRingItem(new Item.Properties().stacksTo(1))
+    );
+
+    public static final DeferredItem<Item> STEAMPUNK_CLOCK = ITEMS.register(
+            "steampunk_clock",
+            () -> new SteampunkClockItem(new Item.Properties().stacksTo(1))
+    );
+
+    public static final DeferredItem<Item> NATURE_CROWN = ITEMS.register(
+            "nature_crown",
+            () -> new NatureCrownItem(new Item.Properties().stacksTo(1))
+    );
+
+    public static final DeferredItem<Item> DEVON_FACE = ITEMS.register(
+            "devon_face",
+            () -> new DevonFaceItem(new Item.Properties().stacksTo(1))
+    );
+
+    public static final DeferredItem<Item> CELLPHONE = ITEMS.register(
+            "cellphone",
+            () -> new CellphoneItem(new Item.Properties().stacksTo(1))
+    );
+
+    public static final DeferredItem<Item> ODISSEU = ITEMS.register(
+            "odisseu",
+            () -> new OdisseuItem(OdisseuItem.createProperties())
+    );
+
+    public static final DeferredItem<Item> LUMINARIA_DOURADA = ITEMS.register(
+            "luminaria_dourada",
+            () -> new LuminariaDouradaItem(new Item.Properties().stacksTo(1))
+    );
+
+    public static final DeferredItem<Item> FORJA_SILENTE = ITEMS.register(
+            "forja_silente",
+            () -> new ForjaSilenteItem(ForjaSilenteItem.createProperties())
+    );
+
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<Boolean>> IS_TEMPORARY = DATA_COMPONENT_TYPES.register(
+            "is_temporary",
+            () -> DataComponentType.<Boolean>builder().persistent(Codec.BOOL).networkSynchronized(ByteBufCodecs.BOOL).build()
+    );
+
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<java.util.UUID>> SOULBOUND_UUID = DATA_COMPONENT_TYPES.register(
+            "soulbound_uuid",
+            () -> DataComponentType.<java.util.UUID>builder().persistent(net.minecraft.core.UUIDUtil.CODEC).networkSynchronized(net.minecraft.core.UUIDUtil.STREAM_CODEC).build()
+    );
+
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MYSTICAL_TAB = CREATIVE_MODE_TABS.register(
             "mystical_tab",
             () -> CreativeModeTab.builder()
@@ -68,14 +120,22 @@ public class Mystical {
                         output.accept(STRONG_REGENERATION_CHARM.get());
                         output.accept(VITA_DEI.get());
                         output.accept(SUMMA_BLASPHEMIA.get());
+                        output.accept(CORAL_RING.get());
+                        output.accept(STEAMPUNK_CLOCK.get());
+                        output.accept(NATURE_CROWN.get());
+                        output.accept(DEVON_FACE.get());
+                        output.accept(CELLPHONE.get());
+                        output.accept(ODISSEU.get());
+                        output.accept(LUMINARIA_DOURADA.get());
+                        output.accept(FORJA_SILENTE.get());
                     }).build()
     );
 
     public Mystical(IEventBus modEventBus, ModContainer modContainer) {
         modEventBus.addListener(this::commonSetup);
-        modEventBus.addListener(this::onEnqueueIMC);
         ITEMS.register(modEventBus);
         CREATIVE_MODE_TABS.register(modEventBus);
+        DATA_COMPONENT_TYPES.register(modEventBus);
         NeoForge.EVENT_BUS.register(this);
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }
@@ -84,10 +144,9 @@ public class Mystical {
         LOGGER.info("Mystical mod carregado!");
     }
 
-    private void onEnqueueIMC(final InterModEnqueueEvent event) {
-        InterModComms.sendTo(CuriosApi.MODID, SlotTypeMessage.REGISTER_TYPE, () -> 
-            new SlotTypeMessage.Builder("charm").size(4).build()
-        );
+    @SubscribeEvent
+    public void onRegisterCommands(RegisterCommandsEvent event) {
+        MysticalCommands.register(event);
     }
 
     @SubscribeEvent
@@ -102,6 +161,8 @@ public class Mystical {
             event.enqueueWork(() -> {
                 CuriosRendererRegistry.register(SUMMA_BLASPHEMIA.get(), () -> new org.mystical.client.SummaBlasphemiaRenderer());
                 CuriosRendererRegistry.register(VITA_DEI.get(), () -> new org.mystical.client.VitaDeiRenderer());
+                CuriosRendererRegistry.register(DEVON_FACE.get(), () -> new org.mystical.client.DevonFaceRenderer());
+                CuriosRendererRegistry.register(NATURE_CROWN.get(), () -> new org.mystical.client.DawnCrownRenderer());
             });
             LOGGER.info("Mystical - cliente iniciado!");
         }

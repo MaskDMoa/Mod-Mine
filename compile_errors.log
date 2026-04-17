@@ -1,0 +1,42 @@
+﻿Reusing configuration cache.
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava
+./gradlew : C:\Users\BigHi\Downloads\Nova pasta\mystical\src\main\java\org\mystical\Mystical.java:111: error: cannot 
+find symbol
+No linha:1 caractere:1
++ ./gradlew compileJava 2>&1 | Out-File -FilePath "C:\Users\BigHi\Downl ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\BigHi\...not find symbol:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+        event.registerItem(CuriosApi.ITEM_CAPABILITY, (stack, context) -> (ICurioItem) stack.getItem(), 
+                                    ^
+  symbol:   variable ITEM_CAPABILITY
+  location: class CuriosApi
+C:\Users\BigHi\Downloads\Nova pasta\mystical\src\main\java\org\mystical\Mystical.java:127: warning: [removal] bus() in 
+EventBusSubscriber has been deprecated and marked for removal
+    @EventBusSubscriber(modid = MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                       ^
+C:\Users\BigHi\Downloads\Nova pasta\mystical\src\main\java\org\mystical\Mystical.java:127: warning: [removal] Bus in 
+EventBusSubscriber has been deprecated and marked for removal
+    @EventBusSubscriber(modid = MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                               ^
+1 error
+2 warnings
+
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 3s
+2 actionable tasks: 1 executed, 1 up-to-date
+Configuration cache entry reused.

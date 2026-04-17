@@ -1,7 +1,86 @@
 {
   "itemGroup.mystical": "Mystical",
+
   "item.mystical.regeneration_charm": "Regeneration Charm",
+  "item.mystical.regeneration_charm.desc": "A gentle hum of restorative energy.",
+  "item.mystical.regeneration_charm.effect": "✦ Regeneration I while equipped",
+
   "item.mystical.strong_regeneration_charm": "Strong Regeneration Charm",
+  "item.mystical.strong_regeneration_charm.desc": "Pulses with amplified healing magic.",
+  "item.mystical.strong_regeneration_charm.effect": "✦ Regeneration II while equipped",
+
   "item.mystical.vita_dei": "Vita Dei",
-  "item.mystical.summa_blasphemia": "Summa Blasphemia"
+  "item.mystical.vita_dei.desc": "A divine mark etched into the soul.",
+  "item.mystical.vita_dei.effect": "✦ Regeneration II while equipped",
+  "item.mystical.vita_dei.cursed": "☠ Cannot be removed once worn",
+  "item.mystical.vita_dei.kept": "☠ Kept on death",
+
+  "item.mystical.summa_blasphemia": "Summa Blasphemia",
+  "item.mystical.summa_blasphemia.desc": "A cursed sigil carved into flesh and spirit.",
+  "item.mystical.summa_blasphemia.effect": "✦ Reflects 30% of damage to attackers",
+  "item.mystical.summa_blasphemia.cursed": "☠ Cannot be removed once worn",
+  "item.mystical.summa_blasphemia.kept": "☠ Kept on death",
+
+  "item.mystical.coral_ring": "Coral Ring",
+  "item.mystical.coral_ring.desc": "Forged in the depths of the abyss.",
+  "item.mystical.coral_ring.effect1": "✦ Water Breathing while equipped",
+  "item.mystical.coral_ring.effect2": "✦ Eating fish grants random buffs",
+
+  "item.mystical.steampunk_clock": "Steampunk Clock",
+  "item.mystical.steampunk_clock.desc": "Gears and mechanisms in perfect sync.",
+  "item.mystical.steampunk_clock.effect": "✦ Removes all effects on use",
+  "item.mystical.steampunk_clock.cooldown": "⏱ Cooldown: 150 seconds",
+
+  "item.mystical.nature_crown": "Dawn Crown",
+  "item.mystical.nature_crown.desc": "Woven from the first light of dawn.",
+  "item.mystical.nature_crown.effect1": "✦ Poison Immunity",
+  "item.mystical.nature_crown.effect2": "✦ Beneficial aura for nearby allies",
+  "item.mystical.nature_crown.armor": "🛡 Leather armor protection",
+
+  "item.mystical.devon_face": "Devon's Face",
+  "item.mystical.devon_face.desc": "A dark mask whispering forgotten secrets.",
+  "item.mystical.devon_face.effect1": "✦ Permanent Night Vision",
+  "item.mystical.devon_face.effect2": "✦ Reveals nearby entities",
+  "item.mystical.devon_face.effect3": "✦ Strength I at night or near enemies",
+  "item.mystical.devon_face.penalty": "⚠ +15% damage received",
+
+  "item.mystical.cellphone": "Cellphone",
+  "item.mystical.cellphone.description": "Calls a random weapon from another dimension.",
+  "item.mystical.cellphone.warning": "⚠ Generated weapons only have one use!",
+
+  "item.mystical.odisseu": "Odisseu",
+  "item.mystical.odisseu.lore1": "To those who have forgotten",
+  "item.mystical.odisseu.lore2": "Their journey....",
+  "item.mystical.odisseu.lore3": "The odyssey had a purpose.",
+  "item.mystical.odisseu.ability": "⚡ Impulse of Odisseu (Shift + Right Click)",
+  "item.mystical.odisseu.ability_desc": "Grants Strength II for 8s. Cooldown: 30s.",
+  "item.mystical.odisseu.ability_warn": "⚠ You take 30% more damage for 10s!",
+
+  "item.mystical.luminaria_dourada": "Golden Luminary",
+  "item.mystical.luminaria_dourada.desc": "A necklace imbued with anxious light.",
+  "item.mystical.luminaria_dourada.overthinking": "✦ Overthinking",
+  "item.mystical.luminaria_dourada.overthinking_desc": "Reveals all entities within 25 blocks.",
+  "item.mystical.luminaria_dourada.escape": "✦ Emergency Exit",
+  "item.mystical.luminaria_dourada.escape_desc": "Teleports to safety when HP < 20%. (90s CD)",
+  "item.mystical.luminaria_dourada.surprise": "✦ Surprise Attack",
+  "item.mystical.luminaria_dourada.surprise_desc": "+30% damage to targets that haven't attacked you.",
+
+  "chat.mystical.cellphone_success": "Signal found! Received: %s",
+  "chat.mystical.cellphone_no_signal": "No signal... your connection failed.",
+  "chat.mystical.cellphone_explode": "Critical error! The battery exploded!",
+  "chat.mystical.cooldowns_reset": "All mystical cooldowns have been reset!",
+  "chat.mystical.odisseu_activate": "The impulse of Odisseu courses through you!",
+  "chat.mystical.luminaria_escape": "Emergency exit activated!",
+  
+  "item.mystical.forja_silente": "Silent Forge",
+  "item.mystical.forja_silente.lore1": "A small fragment of that which will never wither.",
+  "item.mystical.forja_silente.lore2": "A man's soul, long cold, reunites with the warmth of its other versions.",
+  "item.mystical.forja_silente.lore3": ", the blacksmith, in all worlds.",
+  "item.mystical.forja_silente.ability": "⚡ Awakened Forge (Shift + Right Click)",
+  "item.mystical.forja_silente.ability_desc": "Grants Haste II and allows mining obsidian for 60s.",
+  "item.mystical.forja_silente.ability_cooldown": "⏱ Cooldown: 150s (90s after effect)",
+  "item.mystical.forja_silente.normal_tier": "⛏ Mining Level: Iron/Stone",
+  "item.mystical.forja_silente.active_tier": "⛏ Active: Breaks Obsidian!",
+  "chat.mystical.forja_silente_activate": "The forge awakens! Your hands burn with primordial heat!",
+  "chat.mystical.forja_silente_bound": "The Silent Forge felt your soul. It now belongs only to you."
 }
